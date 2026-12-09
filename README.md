@@ -1,8 +1,8 @@
-# SBI Bank – Debit & Credit Analysis
+# Debit & Credit Analysis
 
 ## 1. Project Overview
 
-The **SBI Bank – Debit & Credit Analysis** is an Excel-based Data Analytics project focused on analyzing banking transaction data.
+The **Debit & Credit Analysis** is an Excel-based Data Analytics project focused on analyzing banking transaction data.
 
 The project explores debit and credit amounts, monthly transaction trends, branch-wise transaction performance, transaction methods, bank-wise transaction counts, and risk indicators.
 
