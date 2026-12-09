@@ -123,7 +123,7 @@ SBI-Bank-Debit-Credit-Analysis/
 
 ### Pivot Table Analysis
 
-![Pivot Table Analysis](Dashboard_Screenshots/Pivot_Table_Analysis.png)
+![PowerBI Dashboard](https://github.com/Temsee28/Debit-Credit_Analysis/blob/main/PowerBI_Dashboard2.png)
 
 ## 12. Conclusion
 
